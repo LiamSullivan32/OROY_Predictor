@@ -1,0 +1,11 @@
+# Ignore all generated data except the OROY label file
+Data/*
+!Data/OROY.csv
+.venv/
+catboost_info/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Model/*.cbm
+Model/*.meta.json
+Model/global_scalers.json
